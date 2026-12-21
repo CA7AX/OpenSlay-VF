@@ -53,6 +53,11 @@
 
 OpenSlay-VF 读取终局随机性策牒，**把每一次随机操作从头独立重放**——承诺、种子派生、HMAC 数据流、哈希链、终局揭示——全程不需要 OpenSlay 私有源码，也不增加运行时依赖。对于在线对局，重算所需的真人客户端 nonce 和单局服务器秘密由终局策牒公开提供；验证器无需额外的 nonce 输入，也不接触仍属私密的部署凭据。公开材料重算不出来，策牒就过不了。就这么简单。
 
+> **[下载 OpenSlay 2v2 视频验证资料包](https://drive.google.com/file/d/15xV5NCQkGgSFwixhuf8DDB1HQDS8-WfI/view)**（Google Drive，ZIP，557 KiB）
+>
+> 解压后按 `VERIFY.md` 的步骤，使用[视频中的验证器版本 `2b9912c`](https://github.com/CA7AX/OpenSlay-VF/tree/2b9912c9350b90e6386c579717dbc0882e5655dd)复核四组示例。
+> `verifier/` 目录包含每组示例的随机性记录、本机见证和预期结果。
+
 下面是简化示例：摘要与细节行已省略，哈希也仅作缩写展示。
 
 ```console
