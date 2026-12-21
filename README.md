@@ -52,6 +52,12 @@ secret needed for recomputation; the verifier needs no separate nonce input or
 access to still-secret deployment credentials. If the published evidence
 doesn't recompute, the transcript doesn't pass. It's that simple.
 
+> **[Download the OpenSlay 2v2 video verification pack](https://drive.google.com/file/d/15xV5NCQkGgSFwixhuf8DDB1HQDS8-WfI/view)** (Google Drive, ZIP, 557 KiB)
+>
+> Unzip the pack and follow `VERIFY.md` to reproduce the four checks with
+> [the verifier version used in the video (`2b9912c`)](https://github.com/CA7AX/OpenSlay-VF/tree/2b9912c9350b90e6386c579717dbc0882e5655dd).
+> The `verifier/` folder contains the sample transcripts, witnesses and expected results.
+
 An abridged example follows; summary and detail lines are omitted, and hashes
 are shortened for display:
 
